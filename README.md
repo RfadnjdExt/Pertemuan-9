@@ -1,7 +1,7 @@
 # praktikum9
 
 A new Flutter project.
-DOMAIN: https://pertemuan9-lac.vercel.app/
+DOMAIN: https://pertemuan-9-sandy.vercel.app/
 
 ## Getting Started
 
